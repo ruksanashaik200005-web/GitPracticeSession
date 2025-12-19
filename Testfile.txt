@@ -1,0 +1,4 @@
+it Is git and GitHub workshop
+git init
+git add
+git commit
